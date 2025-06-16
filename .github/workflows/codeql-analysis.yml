@@ -13,8 +13,8 @@ jobs:
     name: Analyze
     runs-on: ubuntu-latest
     strategy:
-      fail-fast: false
-      matrix:
+      fail-fast:
+      matrix
         language:
           - javascript
     steps:
